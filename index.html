@@ -1,650 +1,228 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yasmine Ben Abdelkrim | Ingénieure Énergies Renouvelables</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.24.7/babel.min.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yasmine Ben Abdelkrim · Quantitative Analyst</title>
+<meta name="claude:search" content="Online portfolio of a junior quantitative analyst in energy and commodity markets. Dark, animated trading-desk design with profile, detailed experience, quantitative research projects with GitHub links, skills, education, contact details and a downloadable CV.">
+<meta name="description" content="Portfolio of Yasmine Ben Abdelkrim, junior quantitative analyst: pricing, MtM valuation, PPAs, spread options, backtesting, Python. Ex-TotalEnergies Trading &amp; Risk.">
+<meta property="og:title" content="Yasmine Ben Abdelkrim · Quantitative Analyst">
+<meta property="og:description" content="Pricing, valuation and risk models for energy markets. Experience, quant projects and CV.">
+<meta property="og:image" content="https://yasminebenabdelkrim3-source.github.io/assets/photo2.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23121318'/%3E%3Cpath d='M4 22 C10 20 12 9 17 11 S25 5 28 4' stroke='%23f0a63a' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+:root{--bg:#121318;--bg2:#17181e;--card:#1b1d24;--line:#2a2d36;--ink:#eeece6;--mut:#8f929c;--acc:#f0a63a;--acc2:#ffcf7a;--blue:#5b9be6;--green:#6fd08c;
+--mono:"Geist Mono",ui-monospace,monospace;--sans:"Geist",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{background:var(--bg);color:var(--ink);font:15.5px/1.65 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}img{display:block;max-width:100%}
+::selection{background:var(--acc);color:#111}
+#prog{position:fixed;top:0;left:0;height:2px;width:0;z-index:20;background:linear-gradient(90deg,var(--blue),var(--acc))}
+.wrap{width:min(1180px,100% - 48px);margin:0 auto}
+nav{position:sticky;top:0;z-index:10;background:rgba(18,19,24,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:28px;height:62px}
+.brand{font:500 16px var(--mono);text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand b{width:28px;height:28px;border:1px solid var(--acc);display:grid;place-items:center;font-weight:500;color:var(--acc);font-size:12px}
+.brand i{animation:blink 1.1s steps(1) infinite;color:var(--acc);font-style:normal}@keyframes blink{50%{opacity:0}}
+nav .links{display:flex;gap:4px;margin-left:auto}nav .links a{color:var(--mut);text-decoration:none;font:13px var(--mono);padding:6px 10px;border-radius:2px;transition:color .2s,background .2s}
+nav .links a:hover{color:var(--ink)}nav .links a.on{color:var(--acc);background:rgba(240,166,58,.08)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:#16120a;text-decoration:none;font:500 14px var(--sans);padding:11px 18px;border-radius:2px;border:1px solid var(--acc);transition:transform .15s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px -10px rgba(240,166,58,.7);background:var(--acc2)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}.btn.ghost:hover{border-color:var(--acc);box-shadow:none;background:rgba(240,166,58,.06)}
+.btn.sm{padding:8px 14px;font-size:13px}
+/* HERO */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);min-height:min(92vh,820px);display:flex;align-items:center;padding:70px 0}
+#ascii{position:absolute;inset:0;font:11px/12px var(--mono);color:#454955;white-space:pre;overflow:hidden;user-select:none;opacity:.9}
+.glow{position:absolute;inset:-20%;background:radial-gradient(ellipse 40% 18% at 65% 32%,rgba(240,166,58,.22),transparent 70%),radial-gradient(ellipse 36% 16% at 28% 38%,rgba(91,155,230,.2),transparent 70%);animation:drift 14s ease-in-out infinite alternate;pointer-events:none}
+@keyframes drift{to{transform:translate3d(4%,3%,0) scale(1.05)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,19,24,.2),rgba(18,19,24,.55) 55%,var(--bg) 98%);pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;font:12px var(--mono);color:#cfd3da;border:1px solid var(--line);background:rgba(27,29,36,.7);padding:6px 12px;border-radius:99px}
+.pill:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(111,208,140,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 8px rgba(111,208,140,0)}100%{box-shadow:0 0 0 0 rgba(111,208,140,0)}}
+h1{font:400 clamp(44px,6.6vw,86px)/1.0 var(--mono);letter-spacing:-.04em;margin-top:22px}
+h1 .ln{display:block;overflow:hidden}h1 .ln span{display:inline-block;transform:translateY(105%);animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+h1 .ln:nth-child(2) span{animation-delay:.12s}h1 em{font-style:normal;color:var(--acc);background:linear-gradient(90deg,var(--acc),var(--acc2),var(--acc));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;background-size:200%;animation:up .9s .12s cubic-bezier(.2,.7,.2,1) forwards,shine 5s linear infinite}
+@keyframes up{to{transform:none}}@keyframes shine{to{background-position:200% 0}}
+.who{margin-top:22px;font:14px var(--mono);color:var(--acc)}.who .typed{border-right:2px solid var(--acc);padding-right:2px}
+.lead{margin-top:14px;color:#c9cad0;max-width:560px;font-size:17px}
+.cta{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap}
+.quick{display:flex;gap:18px;margin-top:22px;flex-wrap:wrap;font:13px var(--mono);color:var(--mut)}.quick a{text-decoration:none}.quick a:hover{color:var(--acc)}
+.photo{position:relative;justify-self:end;width:min(360px,100%)}
+.photo .frame{position:relative;background:#fff;aspect-ratio:5/6;overflow:hidden;border:1px solid var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:center 15%}
+.photo .frame:after{content:"";position:absolute;left:0;right:0;height:40%;top:-40%;background:linear-gradient(180deg,transparent,rgba(240,166,58,.18),transparent);animation:scan 5s linear infinite}
+@keyframes scan{to{top:100%}}
+.photo .c{position:absolute;width:18px;height:18px;border:2px solid var(--acc)}.c1{top:-8px;left:-8px;border-right:0!important;border-bottom:0!important}.c2{top:-8px;right:-8px;border-left:0!important;border-bottom:0!important}.c3{bottom:-8px;left:-8px;border-right:0!important;border-top:0!important}.c4{bottom:-8px;right:-8px;border-left:0!important;border-top:0!important}
+.photo .tag{position:absolute;left:-22px;bottom:26px;background:var(--card);border:1px solid var(--line);padding:10px 14px;font:12px/1.5 var(--mono);box-shadow:0 20px 40px -18px rgba(0,0,0,.8);animation:float 6s ease-in-out infinite}
+.photo .tag b{display:block;color:var(--acc);font-weight:500}
+@keyframes float{50%{transform:translateY(-8px)}}
+/* STATS + TICKER */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line);background:var(--bg2)}
+.stats div{padding:28px 24px;border-left:1px solid var(--line)}.stats div:first-child{border-left:0}
+.stats b{display:block;font:400 clamp(30px,3.6vw,44px)/1 var(--mono);color:var(--ink)}.stats b small{font-size:.5em;color:var(--acc);margin-left:4px}
+.stats span{font:12px var(--mono);color:var(--mut);display:block;margin-top:8px}
+.ticker{overflow:hidden;border-bottom:1px solid var(--line);padding:13px 0;background:var(--bg)}
+.tt{display:flex;gap:44px;width:max-content;animation:tick 45s linear infinite;font:12px var(--mono);color:var(--mut);letter-spacing:.08em}
+.tt span:before{content:"▲ ";color:var(--green);font-size:9px}.tt span:nth-child(3n):before{content:"▼ ";color:#e56b6f}
+@keyframes tick{to{transform:translateX(-50%)}}
+/* SECTIONS */
+.sec{padding:110px 0;border-bottom:1px solid var(--line);position:relative}
+.sec.alt{background:var(--bg2)}
+.shead{display:grid;grid-template-columns:180px 1fr;gap:30px;margin-bottom:54px;align-items:end}
+.shead .num{font:13px var(--mono);color:var(--acc);display:flex;align-items:center;gap:12px}
+.shead .num:after{content:"";flex:1;height:1px;background:var(--acc);transform-origin:left;transform:scaleX(0);transition:transform 1s .2s}
+.shead.in .num:after{transform:none}
+h2{font:400 clamp(32px,4.2vw,54px)/1.06 var(--mono);letter-spacing:-.03em}
+.shead p{color:var(--mut);margin-top:12px;max-width:620px}
+/* PROFIL */
+.prof{display:grid;grid-template-columns:1.2fr 1fr;gap:56px}
+.big{font:400 clamp(20px,2.1vw,26px)/1.45 var(--mono);letter-spacing:-.015em;color:#e4e2dc}.big b{color:var(--acc);font-weight:400}
+.prof p.t{color:#c2c3c9;margin-top:18px}.prof p.t b{color:var(--ink);font-weight:500}
+.facts{border:1px solid var(--line);background:var(--card)}
+.facts div{display:grid;grid-template-columns:100px 1fr;padding:16px 20px;border-bottom:1px solid var(--line);font-size:14.5px}.facts div:last-child{border-bottom:0}
+.facts dt{font:12px var(--mono);color:var(--mut);padding-top:2px}
+/* XP timeline */
+.tl{position:relative;padding-left:44px}
+.tl:before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:1px;background:var(--line)}
+.tl .fill{position:absolute;left:11px;top:6px;width:1px;height:0;background:linear-gradient(var(--blue),var(--acc));transition:height .2s linear}
+.xp{position:relative;background:var(--card);border:1px solid var(--line);margin-bottom:22px;transition:border-color .25s,transform .25s}
+.xp:hover{border-color:#3d414d;transform:translateX(4px)}
+.xp:before{content:"";position:absolute;left:-39px;top:30px;width:11px;height:11px;border-radius:50%;background:var(--bg2);border:2px solid var(--acc);box-shadow:0 0 0 5px var(--bg2)}
+.xph{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;padding:26px 30px;border-bottom:1px solid var(--line)}
+.xp h3{font:400 24px var(--mono);letter-spacing:-.02em}.xp .r{color:var(--acc);font-size:14px;margin-top:2px}
+.xp .d{font:12px var(--mono);color:var(--mut);text-align:right;white-space:nowrap;border:1px solid var(--line);padding:4px 10px}
+.xpb{display:grid;grid-template-columns:1.25fr 1fr}.xpb>div{padding:24px 30px}.xpb>div+div{border-left:1px solid var(--line)}
+.lab{font:11px var(--mono);color:var(--mut);text-transform:uppercase;letter-spacing:.1em;margin-bottom:9px;display:flex;align-items:center;gap:8px}
+.lab:before{content:"";width:6px;height:6px;background:var(--acc)}
+.blk+.blk{margin-top:20px}.xp p,.xp li{color:#cfd0d5;font-size:15px}
+.xp ul{list-style:none}.xp li{padding-left:18px;position:relative;margin-bottom:8px}.xp li:before{content:"→";position:absolute;left:0;color:var(--acc)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{font:12px var(--mono);border:1px solid var(--line);padding:4px 9px;color:#c3c6ce;background:rgba(255,255,255,.015);transition:border-color .2s,color .2s}
+.tags span:hover{border-color:var(--acc);color:var(--acc)}
+/* PROJECTS */
+.pg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.p{position:relative;background:var(--card);border:1px solid var(--line);padding:30px;display:flex;flex-direction:column;gap:13px;overflow:hidden;transition:border-color .25s,transform .25s}
+.p:before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--x,50%) var(--y,0%),rgba(240,166,58,.10),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
+.p:hover{border-color:#43475a;transform:translateY(-4px)}.p:hover:before{opacity:1}
+.p.w{grid-column:span 2}
+.ph{display:flex;align-items:center;gap:14px}
+.ico{width:46px;height:46px;border:1px solid var(--line);display:grid;place-items:center;flex:none;background:var(--bg)}
+.ico svg{width:30px;height:30px;fill:none;stroke:var(--acc);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ico svg *{stroke-dasharray:120;stroke-dashoffset:120;transition:stroke-dashoffset 1.6s ease}.p.in .ico svg *{stroke-dashoffset:0}
+.area{font:12px var(--mono);color:var(--mut)}
+.p h3{font:400 23px/1.25 var(--mono);letter-spacing:-.02em}.p .q{color:var(--ink);font-size:16.5px}.p p{color:#c2c3c9}
+.pts{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 28px}.pts li{padding-left:18px;position:relative;color:#c2c3c9}.pts li:before{content:"→";position:absolute;left:0;color:var(--acc)}
+.chart{background:#fff;padding:12px;margin-top:4px}.chart figcaption{font:11px var(--mono);color:#555;margin-top:6px}
+.go{margin-top:auto;align-self:flex-start;font:13px var(--mono);color:var(--acc);text-decoration:none;border-bottom:1px solid transparent;padding-top:6px}.go:hover{border-color:var(--acc)}
+/* SKILLS */
+.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.sk>div{background:var(--card);border:1px solid var(--line);padding:24px;border-top:2px solid var(--acc)}
+.sk h4{font:500 13px var(--mono);color:var(--ink);margin-bottom:14px}
+.edu{margin-top:60px;border-top:1px solid var(--line)}
+.edu .e{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line);transition:background .2s}
+.edu .e:hover{background:rgba(255,255,255,.015)}.edu .e>span{font:13px var(--mono);color:var(--acc);padding-top:2px}.edu b{font-weight:500}.edu p{color:var(--mut);font-size:14.5px;margin-top:2px}
+/* CONTACT */
+.contact h2{font-size:clamp(40px,6vw,76px)}
+.ct{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:44px}
+.ct a{display:block;background:var(--card);border:1px solid var(--line);padding:22px;text-decoration:none;transition:border-color .2s,transform .2s}
+.ct a:hover{border-color:var(--acc);transform:translateY(-3px)}
+.ct small{display:block;font:11px var(--mono);color:var(--mut);text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px}
+.ct span{font:14px var(--mono);overflow-wrap:anywhere}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;padding:26px 0;font:12px var(--mono);color:var(--mut)}footer a{text-decoration:none}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+@media(max-width:960px){nav .links{display:none}nav .wrap{justify-content:space-between}
+.hero{padding:48px 0 60px;min-height:0}.hero .wrap{grid-template-columns:1fr;gap:44px}.photo{justify-self:start;width:min(300px,85%)}
+.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(3){border-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}
+.shead{grid-template-columns:1fr;gap:12px}.prof{grid-template-columns:1fr;gap:36px}
+.xpb{grid-template-columns:1fr}.xpb>div+div{border-left:0;border-top:1px solid var(--line)}.xph{flex-direction:column;padding:22px}.xpb>div{padding:22px}.xp .d{text-align:left}
+.tl{padding-left:30px}.xp:before{left:-25px}.tl:before,.tl .fill{left:4px}
+.pg{grid-template-columns:1fr}.p.w{grid-column:auto}.pts{grid-template-columns:1fr}.p{padding:24px}
+.sk,.ct{grid-template-columns:1fr 1fr}.sec{padding:80px 0}.edu .e{grid-template-columns:1fr;gap:4px}footer .wrap{flex-direction:column}}
+@media(max-width:560px){.sk,.ct{grid-template-columns:1fr}.photo .tag{left:auto;right:-10px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.rv{opacity:1;transform:none;transition:none}h1 .ln span{transform:none}.ico svg *{stroke-dashoffset:0}}
+
+</style>
 </head>
 <body>
-    <!-- Fond animé élégant -->
-    <div class="ocean-background">
-        <div class="wave"></div>
-        <div class="wave"></div>
-        <div class="wave"></div>
-        <div class="wave"></div>
-        <div class="floating-elements">
-            <div class="floating-element el1"><i class="fas fa-bolt"></i></div>
-            <div class="floating-element el2"><i class="fas fa-sun"></i></div>
-            <div class="floating-element el3"><i class="fas fa-wind"></i></div>
-            <div class="floating-element el4"><i class="fas fa-leaf"></i></div>
-        </div>
-    </div>
+<div id="prog"></div>
+<nav><div class="wrap"><a class="brand" href="#top"><b>YB</b>yasmine<i>_</i></a><div class="links"><a href="#profil">Profile</a><a href="#exp">Experience</a><a href="#projets">Projects</a><a href="#comp">Skills</a><a href="#contact">Contact</a></div><a class="btn sm" href="assets/Yasmine_BEN_ABDELKRIM_CV.pdf" download>CV PDF ↓</a></div></nav>
+<main id="top">
+<section class="hero"><div id="ascii" aria-hidden="true"></div><div class="glow"></div>
+<div class="wrap"><div>
+<span class="pill">Paris · open to full-time roles</span>
+<h1><span class="ln"><span>Pricing risk,</span></span><span class="ln"><span>one <em>model</em> at a time.</span></span></h1>
+<p class="who">Yasmine Ben Abdelkrim · <span class="typed" data-words="Quantitative Analyst|Quant Research · Pricing · Risk|Energy &amp; Commodities|Python · Monte Carlo">Quantitative Analyst</span></p>
+<p class="lead">I build pricing, valuation and risk models for energy markets: renewable assets, PPAs, forward curves and systematic strategies.</p>
+<div class="cta"><a class="btn" href="assets/Yasmine_BEN_ABDELKRIM_CV.pdf" download>Download my CV ↓</a><a class="btn ghost" href="#projets">See my projects</a></div>
+<div class="quick"><a href="mailto:yasminebenabdelkrim3@gmail.com">yasminebenabdelkrim3@gmail.com</a><a href="tel:+33767000943">+33 7 67 00 09 43</a><a href="https://github.com/yasminebenabdelkrim3-source" target="_blank" rel="noopener">GitHub ↗</a><a href="https://linkedin.com/in/yasmine-ben-abdelkrim" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+</div>
+<figure class="photo rv d2"><div class="frame"><img src="assets/photo2.jpg" alt="Portrait of Yasmine Ben Abdelkrim" width="600" height="720"></div><span class="c c1"></span><span class="c c2"></span><span class="c c3"></span><span class="c c4"></span>
+<figcaption class="tag"><b>Ex-TotalEnergies</b>Trading &amp; Risk · 2026</figcaption></figure>
+</div></section>
+<div class="stats"><div><b data-n="6">0</b><span>months on a trading floor</span></div><div><b data-n="4">0</b><span>roles in energy</span></div><div><b data-n="6">0</b><span>quant research projects</span></div><div><b data-n="5">0</b><span>languages spoken</span></div></div>
+<div class="ticker" aria-hidden="true"><div class="tt"><span>PRICING</span><span>MtM</span><span>PPA</span><span>SPREAD OPTIONS</span><span>MONTE CARLO</span><span>BACKTESTING</span><span>VaR / CVaR</span><span>FUTURES CURVES</span><span>CARRY</span><span>LSMC</span><span>MACHINE LEARNING</span><span>PYTHON</span><span>SQL</span><span>POWER BI</span><span>PRICING</span><span>MtM</span><span>PPA</span><span>SPREAD OPTIONS</span><span>MONTE CARLO</span><span>BACKTESTING</span><span>VaR / CVaR</span><span>FUTURES CURVES</span><span>CARRY</span><span>LSMC</span><span>MACHINE LEARNING</span><span>PYTHON</span><span>SQL</span><span>POWER BI</span></div></div>
 
-    <!-- Navigation rapide -->
-    <div class="quick-nav">
-        <a href="#présentation" class="nav-dot active" data-section="présentation"></a>
-        <a href="#formation" class="nav-dot" data-section="formation"></a>
-        <a href="#projets" class="nav-dot" data-section="projets"></a>
-        <a href="#expériences" class="nav-dot" data-section="expériences"></a>
-        <a href="#associations" class="nav-dot" data-section="associations"></a>
-        <a href="#contact" class="nav-dot" data-section="contact"></a>
-    </div>
+<section class="sec" id="profil"><div class="wrap"><div class="shead rv"><p class="num">01 · Profile</p><div><h2>Strong maths,<br>applied to markets.</h2></div></div>
+<div class="prof"><div class="rv"><p class="big">Junior quantitative analyst, trained on the <b>TotalEnergies</b> trading floor. I turn probability and tested Python into prices, P&amp;L and risk measures.</p><p class="t">Junior quantitative analyst focused on energy and commodity markets. During six months at <b>TotalEnergies (Trading &amp; Risk)</b>, I built pricing and mark-to-market models for renewable assets, used daily for P&amp;L and trading-cost analysis.</p><p class="t">My foundation: probability, stochastic processes and numerical methods (French MP preparatory classes, ENIT engineering degree, MSc in Renewable Energy at Institut Polytechnique de Paris), and demanding Python practice: tested, reproducible, production-ready code.</p><p class="t">I am looking for a <b>full-time quantitative role</b> where I can combine my passion for quantitative finance with my mathematical background: quant research, pricing, risk or systematic trading, in energy, commodities or broader financial markets.</p></div>
+<div class="rv d2"><dl class="facts"><div><dt>Based in</dt><dd>Paris</dd></div><div><dt>Looking for</dt><dd>Full-time quant role · research, pricing, risk, trading</dd></div><div><dt>Languages</dt><dd>French C1 · English C1 · Arabic native · German B2 · Italian B2</dd></div><div><dt>Code</dt><dd>Python · SQL · C / C++ · C# · Java</dd></div><div><dt>Email</dt><dd><a href="mailto:yasminebenabdelkrim3@gmail.com">yasminebenabdelkrim3@gmail.com</a></dd></div><div><dt>Phone</dt><dd><a href="tel:+33767000943">+33 7 67 00 09 43</a></dd></div></dl></div></div></div></section>
 
-    <div id="root">
-        <div class="loading-spinner">
-            <div class="spinner"></div>
-            <p>Chargement du portfolio...</p>
-        </div>
-    </div>
+<section class="sec alt" id="exp"><div class="wrap"><div class="shead rv"><p class="num">02 · Experience</p><div><h2>What I delivered,<br>what I learned.</h2><p>For each role: the context, what I achieved, the skills I gained and the tools I used.</p></div></div>
+<div class="tl"><div class="fill"></div><article class="xp rv"><div class="xph"><div><h3>TotalEnergies</h3><p class="r">Quantitative Analyst Intern · Trading &amp; Risk</p></div><p class="d">Apr – Oct 2026 · France</p></div>
+<div class="xpb"><div><div class="blk"><p class="lab">Context</p><p>Trading &amp; Risk team, supporting traders on a portfolio of renewable energy assets.</p></div><div class="blk"><p class="lab">Achievements</p><ul><li>Built pricing, valuation and mark-to-market models for renewable assets, supporting daily P&amp;L and trading-cost analysis.</li><li>Developed an ML-powered predictive dashboard forecasting deal win/loss probability from market conditions, portfolio composition and competitive pricing.</li><li>Automated reporting and data pipelines in Python, improving reproducibility, testing and reliability across production and simulation workflows.</li></ul></div></div>
+<div><div class="blk"><p class="lab">Skills gained</p><p>MtM valuation, P&amp;L, trading costs, portfolio construction, backtesting, simulation, risk metrics, working with traders.</p></div><div class="blk"><p class="lab">Tools</p><div class="tags"><span>Python</span><span>Power BI</span><span>Machine learning</span><span>Data pipelines</span></div></div></div></div></article><article class="xp rv"><div class="xph"><div><h3>Engie</h3><p class="r">Data Strategy &amp; Process Optimization Consultant</p></div><p class="d">Jan – Mar 2026 · France</p></div>
+<div class="xpb"><div><div class="blk"><p class="lab">Context</p><p>Data and performance-monitoring assignment supporting strategic decisions.</p></div><div class="blk"><p class="lab">Achievements</p><ul><li>Structured strategic datasets and delivered analytics and diagnostics to support decision-making and monitoring.</li></ul></div></div>
+<div><div class="blk"><p class="lab">Skills gained</p><p>Data modelling, diagnostics, reporting to decision-makers, KPI monitoring.</p></div><div class="blk"><p class="lab">Tools</p><div class="tags"><span>Data analysis</span><span>Data modelling</span></div></div></div></div></article><article class="xp rv"><div class="xph"><div><h3>ACTIA Engineering</h3><p class="r">Intelligent Systems Research Intern</p></div><p class="d">Jun – Aug 2025 · Tunisia</p></div>
+<div class="xpb"><div><div class="blk"><p class="lab">Context</p><p>R&amp;D on real-time energy monitoring.</p></div><div class="blk"><p class="lab">Achievements</p><ul><li>Designed an energy monitoring system with predictive algorithms (LSTM, regression) for real-time optimization, production monitoring, anomaly detection and time-series forecasting.</li></ul></div></div>
+<div><div class="blk"><p class="lab">Skills gained</p><p>Time series, deep learning, anomaly detection, optimization, real-time monitoring.</p></div><div class="blk"><p class="lab">Tools</p><div class="tags"><span>Python</span><span>LSTM</span><span>SQL</span><span>Machine learning</span></div></div></div></div></article><article class="xp rv"><div class="xph"><div><h3>STEG</h3><p class="r">Energy Engineering Intern · Photovoltaics</p></div><p class="d">Jun – Jul 2024 · Tunisia</p></div>
+<div class="xpb"><div><div class="blk"><p class="lab">Context</p><p>Société Tunisienne d&#x27;Électricité et de Gaz, the national utility.</p></div><div class="blk"><p class="lab">Achievements</p><ul><li>Designed 3 photovoltaic projects (5 MW) with technical and financial studies.</li><li>Drafted 50 compliance reports.</li></ul></div></div>
+<div><div class="blk"><p class="lab">Skills gained</p><p>PV sizing, project economics, regulation, rigorous documentation.</p></div><div class="blk"><p class="lab">Tools</p><div class="tags"><span>PVsyst</span><span>CATIA</span><span>SolidWorks</span></div></div></div></div></article></div></div></section>
 
-    <script type="text/babel" data-type="module">
-        console.log('React version:', React.version);
+<section class="sec" id="projets"><div class="wrap"><div class="shead rv"><p class="num">03 · Projects</p><div><h2>Quantitative research.</h2><p>Each project starts from a real desk question and ends with a tested model.</p></div></div>
+<div class="pg"><article class="p w rv d1"><div class="ph"><span class="ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 22 C8 20 10 8 16 10 S24 4 30 3"/><path d="M2 28h28"/></svg></span><span class="area">Futures · Systematic</span></div><h3>Energy Futures Carry</h3><p class="q">Does the shape of the futures curve predict returns in energy markets?</p><p>Tests whether carry (backwardation / contango) earns a risk premium across NYMEX energy futures (WTI, Henry Hub, RBOB, heating oil), how it interacts with momentum, and how robust it is across 2008, the 2014-16 oil glut, negative WTI in April 2020 and the 2022 energy crisis.</p><ul class="pts"><li>EIA data pipeline with local cache, up to 39 years of daily prices.</li><li>Rolled returns measured on the same physical contract: no fake jumps at expiry.</li><li>Expiry calendar validated against the prices themselves, then an annualised carry signal.</li><li>Unit tests on a synthetic market, GitHub Actions CI.</li></ul><div class="tags"><span>Python</span><span>pandas</span><span>pytest</span><span>EIA API</span><span>GitHub Actions</span></div><a class="go" href="https://github.com/yasminebenabdelkrim3-source/energy-futures-carry" target="_blank" rel="noopener">View the code on GitHub ↗</a></article><article class="p w rv d2"><div class="ph"><span class="ico"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="6"/><path d="M16 2v4M16 26v4M2 16h4M26 16h4M6 6l3 3M23 23l3 3M26 6l-3 3M9 23l-3 3"/></svg></span><span class="area">Power · Valuation</span></div><h3>Solar PPA Valuation &amp; Risk</h3><p class="q">What is the fair price of a 50 MW pay-as-produced solar PPA in France, and how much risk does the buyer carry?</p><p>Joint simulation of hourly prices and production (Ornstein-Uhlenbeck, jumps, solar cannibalisation), capture price and P05-P95 range, profile cost, CVaR-adjusted strike, value of a negative-price clause, and minimum-variance monthly baseload hedge.</p><figure class="chart"><img src="assets/ppa_overview.jpg" alt="PPA model charts: price vs production, hedged and unhedged P&amp;L, from baseload to strike"><figcaption>Monte Carlo over 500 scenarios, illustrative market assumptions.</figcaption></figure><div class="tags"><span>Python</span><span>NumPy</span><span>Monte Carlo</span><span>CVaR</span><span>Hedging</span></div></article><article class="p rv d1"><div class="ph"><span class="ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 24 L10 14 L16 18 L24 6 L30 9"/><path d="M2 28 L10 22 L16 24 L24 16 L30 18"/></svg></span><span class="area">Gas · Power · Options</span></div><h3>Gas Plant as a Real Option</h3><p>Valuation of a 400 MW CCGT as an option on the clean spark spread: mean-reverting jump processes (power, TTF, EUA), Margrabe and Kirk formulas, Monte Carlo and Greeks, dynamic programming and LSMC for operational constraints, delta hedging.</p><div class="tags"><span>Spread options</span><span>LSMC</span><span>Greeks</span><span>Delta hedging</span></div></article><article class="p rv d2"><div class="ph"><span class="ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 18 Q8 6 14 14 T30 10"/><path d="M2 22 Q8 12 14 19 T30 15"/></svg></span><span class="area">Statistical arbitrage</span></div><h3>Pair Trading</h3><p>Pair-trading strategy: pair selection through cointegration, mean-reversion signal on the spread, and backtest with transaction costs.</p><div class="tags"><span>Cointegration</span><span>Backtesting</span><span>Python</span></div></article><article class="p rv d1"><div class="ph"><span class="ico"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="5" cy="8" r="2.5"/><circle cx="5" cy="24" r="2.5"/><circle cx="16" cy="6" r="2.5"/><circle cx="16" cy="16" r="2.5"/><circle cx="16" cy="26" r="2.5"/><circle cx="27" cy="16" r="2.5"/><path d="M7 9l7-3M7 9l7 7M7 23l7-7M7 23l7 3M18 6l7 9M18 16h7M18 26l7-9"/></svg></span><span class="area">Machine learning</span></div><h3>Machine Learning Models</h3><p>Models applied to market and energy data: time-series forecasting, classification and anomaly detection.</p><div class="tags"><span>scikit-learn</span><span>LSTM</span><span>Time series</span></div></article><article class="p rv d2"><div class="ph"><span class="ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 6h24v20H4zM4 16h24M16 6v20"/><circle cx="16" cy="16" r="3"/></svg></span><span class="area">Optimization</span></div><h3>Smart Grids &amp; Flexibility</h3><p>AI-driven digital twin for smart-grid optimization (simulation, constrained optimization, anomaly detection) and FlexTerritory, allocation algorithms that mobilise local flexibility assets with cost modelling.</p><div class="tags"><span>Optimization</span><span>Simulation</span><span>ML</span><span>Allocation</span></div></article></div></div></section>
 
-        const App = () => {
-            const [activeSection, setActiveSection] = React.useState('présentation');
+<section class="sec alt" id="comp"><div class="wrap"><div class="shead rv"><p class="num">04 · Skills</p><div><h2>The toolkit.</h2></div></div>
+<div class="sk"><div class="rv d0"><h4>Quantitative finance</h4><div class="tags"><span>Pricing &amp; MtM valuation</span><span>Options &amp; spread options</span><span>Monte Carlo</span><span>Forward curves</span><span>Backtesting</span><span>Portfolio construction</span><span>VaR / CVaR</span><span>Trading costs</span></div></div><div class="rv d1"><h4>Maths &amp; data science</h4><div class="tags"><span>Probability &amp; statistics</span><span>Stochastic processes</span><span>Optimization</span><span>Numerical methods</span><span>Machine learning</span><span>Deep learning</span><span>Time series</span></div></div><div class="rv d2"><h4>Engineering</h4><div class="tags"><span>Python (NumPy, pandas, pytest)</span><span>SQL</span><span>C / C++</span><span>C#</span><span>Java</span><span>MATLAB / Simulink</span><span>Power BI</span><span>Git &amp; CI</span></div></div><div class="rv d3"><h4>Energy</h4><div class="tags"><span>Power &amp; gas markets</span><span>Renewables &amp; PPAs</span><span>Photovoltaics (PVsyst)</span><span>Flexibility &amp; smart grids</span></div></div></div>
+<div class="edu"><div class="e rv"><span>2025 – 2026</span><div><b>Institut Polytechnique de Paris · ENSTA Paris</b><p>MSc Science and Technology for Renewable Energies: optimization, probability &amp; statistics, numerical methods, data science, ML, energy markets.</p></div></div><div class="e rv"><span>2023 – 2025</span><div><b>École Nationale d&#x27;Ingénieurs de Tunis (ENIT)</b><p>Engineering degree in Electrical Engineering, embedded systems: stochastic processes, signal processing, numerical methods, control theory.</p></div></div><div class="e rv"><span>2021 – 2023</span><div><b>IPEST · Preparatory classes (MP)</b><p>Intensive mathematics and physics: probability, statistics, linear algebra, analysis.</p></div></div><div class="e rv"><span>2021</span><div><b>Pilot School of Ariana</b><p>Baccalaureate in Mathematics, highest honours (top 5% nationally).</p></div></div></div></div></section>
 
-            const sections = [
-                'Présentation',
-                'Formation',
-                'Projets',
-                'Expériences',
-                'Associations',
-                'Contact'
-            ];
-
-            // Header élégant
-            const Header = () => (
-                <header className="site-header">
-                    <div className="container">
-                        <div className="header-content">
-                            <div className="brand-section">
-                                <h1 className="brand-name">Yasmine Ben Abdelkrim</h1>
-                                <p className="brand-title">
-                                    <span className="title-icon">⚡</span>
-                                    Ingénieure en Énergies Renouvelables & Innovation
-                                </p>
-                            </div>
-                            <nav className="nav">
-                                {sections.map((section) => (
-                                    <button
-                                        key={section}
-                                        onClick={() => {
-                                            setActiveSection(section.toLowerCase().replace(' ', '-'));
-                                            document.getElementById(section.toLowerCase().replace(' ', '-'))?.scrollIntoView({behavior: 'smooth'});
-                                        }}
-                                        className={`nav-btn ${activeSection === section.toLowerCase().replace(' ', '-') ? 'active' : ''}`}
-                                    >
-                                        <span className="nav-text">{section}</span>
-                                        <div className="nav-underline"></div>
-                                    </button>
-                                ))}
-                            </nav>
-                            <div className="header-actions">
-                                <a href="#contact" className="contact-btn">
-                                    <i className="fas fa-paper-plane"></i>
-                                    Me Contacter
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </header>
-            );
-
-            // Hero Section Super Attirante
-            const Presentation = () => (
-                <section id="présentation" className="hero-section">
-                    <div className="hero-background">
-                        <div className="hero-glow"></div>
-                    </div>
-                    <div className="container">
-                        <div className="hero-content">
-                            <div className="hero-text">
-                                <div className="hero-badge">
-                                    <i className="fas fa-star"></i>
-                                    Portfolio Innovant
-                                </div>
-                                <h1 className="hero-title">
-                                    <span className="title-line">Transformer</span>
-                                    <span className="title-line accent">l'Énergie</span>
-                                    <span className="title-line">en Avenir</span>
-                                </h1>
-                                <p className="hero-description">
-                                    <strong>Ingénieure passionnée</strong> par les énergies renouvelables et l'innovation technologique. 
-                                    Je conçois des solutions durables qui marient expertise technique et vision écologique 
-                                    pour construire un avenir énergétique plus responsable.
-                                </p>
-                                
-                                <div className="hero-features">
-                                    <div className="feature">
-                                        <div className="feature-icon">
-                                            <i className="fas fa-solar-panel"></i>
-                                        </div>
-                                        <div className="feature-content">
-                                            <h4>Énergies Renouvelables</h4>
-                                            <p>Solutions solaires, éoliennes et biomasse</p>
-                                        </div>
-                                    </div>
-                                    <div className="feature">
-                                        <div className="feature-icon">
-                                            <i className="fas fa-robot"></i>
-                                        </div>
-                                        <div className="feature-content">
-                                            <h4>Innovation Technologique</h4>
-                                            <p>Robotique, IA et systèmes intelligents</p>
-                                        </div>
-                                    </div>
-                                    <div className="feature">
-                                        <div className="feature-icon">
-                                            <i className="fas fa-leaf"></i>
-                                        </div>
-                                        <div className="feature-content">
-                                            <h4>Développement Durable</h4>
-                                            <p>Projets éco-responsables et impact positif</p>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div className="hero-actions">
-                                    <a href="#projets" className="btn btn-primary">
-                                        <i className="fas fa-rocket"></i>
-                                        Voir mes Projets
-                                    </a>
-                                    <a href="#contact" className="btn btn-secondary">
-                                        <i className="fas fa-download"></i>
-                                        Télécharger CV
-                                    </a>
-                                </div>
-                            </div>
-                            
-                            <div className="hero-visual">
-                                <div className="profile-card">
-                                    <div className="card-glow"></div>
-                                    <div className="profile-image-container">
-                                        <img src="assets/ma_photo.jpg" alt="Yasmine Ben Abdelkrim" className="profile-image" onError={(e) => {
-                                            e.target.style.display = 'none';
-                                            e.target.nextElementSibling.style.display = 'flex';
-                                        }} />
-                                        <div className="profile-placeholder">
-                                            <i className="fas fa-user-graduate"></i>
-                                        </div>
-                                        <div className="profile-badge">
-                                            <i className="fas fa-graduation-cap"></i>
-                                            École Polytechnique
-                                        </div>
-                                    </div>
-                                    <div className="profile-info">
-                                        <h3>Yasmine Ben Abdelkrim</h3>
-                                        <p class="profile-subtitle">Innovation Énergétique & Technologie</p>
-                                        <div className="profile-stats">
-                                            <div className="stat">
-                                                <div className="stat-number">10+</div>
-                                                <div className="stat-label">Projets</div>
-                                            </div>
-                                            <div className="stat">
-                                                <div className="stat-number">5</div>
-                                                <div className="stat-label">Prix</div>
-                                            </div>
-                                            <div className="stat">
-                                                <div className="stat-number">2</div>
-                                                <div className="stat-label">Années XP</div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-            );
-
-            // Formation Section
-            const FormationAcademique = () => (
-                <section id="formation" className="section">
-                    <div className="container">
-                        <div className="section-header">
-                            <h2 className="section-title">
-                                <span className="section-icon">🎓</span>
-                                Parcours Académique
-                            </h2>
-                            <p className="section-subtitle">Un cursus d'excellence au service de l'innovation énergétique</p>
-                        </div>
-                        <div className="timeline">
-                            {[
-                                {
-                                    year: "2025 - 2026",
-                                    title: "Master M2 - Sciences and Technology for Renewable Energy",
-                                    location: "École Polytechnique de Paris, France",
-                                    description: "Spécialisation en énergies renouvelables et technologies durables",
-                                    icon: "fas fa-graduation-cap",
-                                    color: "#3B82F6"
-                                },
-                                {
-                                    year: "2023 - 2025",
-                                    title: "Cycle d'ingénieur en Génie Électrique",
-                                    location: "École nationale d'ingénieurs de Tunis (ENIT), Tunisie",
-                                    description: "Spécialisation systèmes énergétiques et automatisme",
-                                    icon: "fas fa-bolt",
-                                    color: "#10B981"
-                                },
-                                {
-                                    year: "2021 - 2023",
-                                    title: "Cycle préparatoire - Mathématiques-Physique (MP)",
-                                    location: "Institut préparatoire IPEST, Tunisie",
-                                    description: "Formation intensive en sciences fondamentales",
-                                    icon: "fas fa-atom",
-                                    color: "#8B5CF6"
-                                },
-                                {
-                                    year: "2021",
-                                    title: "Baccalauréat Mathématiques",
-                                    location: "Lycée pilote de l'Ariana, Tunisie",
-                                    description: "Mention Très Bien - Moyenne : 18.78/20",
-                                    icon: "fas fa-medal",
-                                    color: "#F59E0B"
-                                }
-                            ].map((item, index) => (
-                                <div key={index} className="timeline-item">
-                                    <div className="timeline-marker" style={{backgroundColor: item.color}}>
-                                        <i className={item.icon}></i>
-                                    </div>
-                                    <div className="timeline-content">
-                                        <div className="timeline-year">{item.year}</div>
-                                        <h3 className="timeline-title">{item.title}</h3>
-                                        <p className="timeline-location">{item.location}</p>
-                                        <p className="timeline-description">{item.description}</p>
-                                    </div>
-                                </div>
-                            ))}
-                        </div>
-                    </div>
-                </section>
-            );
-
-            // Projets Section
-            const Projets = () => {
-                const projects = [
-                    {
-                        icon: "fas fa-robot",
-                        title: "Robot Autonome Suiveur de Cible",
-                        description: "Développement d'un système robotique autonome avec algorithmes de suivi intelligent et gestion multi-capteurs.",
-                        tags: ["Robotique", "IA", "Python", "Computer Vision"],
-                        status: "complété"
-                    },
-                    {
-                        icon: "fas fa-shoe-prints",
-                        title: "Carrelage Piézoélectrique Générateur",
-                        description: "Conception innovante de carrelage convertissant l'énergie mécanique en électricité. Prix de la meilleure idée impactante.",
-                        tags: ["Énergie", "Innovation", "Prix", "Développement Durable"],
-                        status: "complété"
-                    },
-                    {
-                        icon: "fas fa-leaf",
-                        title: "Neorganic - Biodigesteurs Agricoles",
-                        description: "Optimisation de processus de fermentation anaérobie pour production de biogaz et engrais naturels.",
-                        tags: ["Biogaz", "Agriculture", "Énergie Renouvelable", "Innovation"],
-                        status: "en cours"
-                    },
-                    {
-                        icon: "fas fa-tint",
-                        title: "Système de Désalinisation Solaire",
-                        description: "Solution innovante pour lutter contre le stress hydrique via osmose inverse alimentée par énergie solaire.",
-                        tags: ["Eau", "Solaires", "OSMOSE", "Développement Durable"],
-                        status: "complété"
-                    },
-                    {
-                        icon: "fas fa-trophy",
-                        title: "Enactus - Souaqi Farms",
-                        description: "Projet primé transformant les déchets agricoles en ressources durables. Financement 5000€ obtenu.",
-                        tags: ["Enactus", "Prix", "Entrepreneuriat", "Impact Social"],
-                        status: "complété"
-                    },
-                    {
-                        icon: "fas fa-sun",
-                        title: "Installation Photovoltaïque Résidentielle",
-                        description: "Étude complète et dimensionnement d'installation PV pour autonomie énergétique domestique.",
-                        tags: ["Photovoltaïque", "STEG", "Énergie Solaire", "Ingénierie"],
-                        status: "complété"
-                    }
-                ];
-
-                return (
-                    <section id="projets" className="section alt">
-                        <div className="container">
-                            <div className="section-header">
-                                <h2 className="section-title">
-                                    <span className="section-icon">🚀</span>
-                                    Projets Innovants
-                                </h2>
-                                <p className="section-subtitle">Des réalisations concrètes au service de la transition énergétique</p>
-                            </div>
-                            <div className="projects-grid">
-                                {projects.map((project, index) => (
-                                    <div key={index} className={`project-card ${project.status}`}>
-                                        <div className="project-header">
-                                            <div className="project-icon">
-                                                <i className={project.icon}></i>
-                                            </div>
-                                            <div className="project-status">{project.status}</div>
-                                        </div>
-                                        <h3 className="project-title">{project.title}</h3>
-                                        <p className="project-description">{project.description}</p>
-                                        <div className="project-tags">
-                                            {project.tags.map((tag, tagIndex) => (
-                                                <span key={tagIndex} className="project-tag">{tag}</span>
-                                            ))}
-                                        </div>
-                                        <div className="project-actions">
-                                            <button className="project-btn">
-                                                <i className="fas fa-eye"></i>
-                                                Voir Détails
-                                            </button>
-                                        </div>
-                                    </div>
-                                ))}
-                            </div>
-                        </div>
-                    </section>
-                );
-            };
-
-            // Experiences Section
-            const Experiences = () => (
-                <section id="expériences" className="section">
-                    <div className="container">
-                        <div className="section-header">
-                            <h2 className="section-title">
-                                <span className="section-icon">💼</span>
-                                Expériences Professionnelles
-                            </h2>
-                            <p className="section-subtitle">Des stages enrichissants au cœur de l'industrie énergétique</p>
-                        </div>
-                        <div className="experiences-grid">
-                            <div className="experience-card">
-                                <div className="experience-header">
-                                    <div className="company-logo">
-                                        <i className="fas fa-microchip"></i>
-                                    </div>
-                                    <div className="experience-info">
-                                        <h3 className="company-name">ACTIA Engineering</h3>
-                                        <div className="experience-meta">
-                                            <span className="experience-date">Été 2025</span>
-                                            <span className="experience-location">Tunis, Tunisie</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                <h4 className="experience-title">Stage Ingénieur - Systèmes Intelligents</h4>
-                                <ul className="experience-list">
-                                    <li>Conception de solutions interactives pour le monitoring énergétique</li>
-                                    <li>Implémentation de systèmes embarqués pour l'analyse de données</li>
-                                    <li>Intégration d'algorithmes d'IA pour l'optimisation énergétique</li>
-                                </ul>
-                                <div className="experience-skills">
-                                    <span className="skill-tag">Systèmes Embarqués</span>
-                                    <span className="skill-tag">IA</span>
-                                    <span className="skill-tag">Monitoring</span>
-                                </div>
-                            </div>
-                            
-                            <div className="experience-card">
-                                <div className="experience-header">
-                                    <div className="company-logo">
-                                        <i className="fas fa-bolt"></i>
-                                    </div>
-                                    <div className="experience-info">
-                                        <h3 className="company-name">STEG</h3>
-                                        <div className="experience-meta">
-                                            <span className="experience-date">Été 2024</span>
-                                            <span className="experience-location">Tunis, Tunisie</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                <h4 className="experience-title">Stage Ouvrier - Énergie Photovoltaïque</h4>
-                                <ul className="experience-list">
-                                    <li>Conception et planification de projets photovoltaïques</li>
-                                    <li>Coordination inter-services et gestion de projet</li>
-                                    <li>Application des normes et réglementations environnementales</li>
-                                </ul>
-                                <div className="experience-skills">
-                                    <span className="skill-tag">Photovoltaïque</span>
-                                    <span className="skill-tag">Gestion de Projet</span>
-                                    <span className="skill-tag">Normes</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-            );
-
-            // Vie Associative Section
-            const VieAssociative = () => {
-                const associations = [
-                    {
-                        icon: "fas fa-flag",
-                        title: "Team Leader - Enactus ENIT",
-                        description: "Direction d'une équipe dédiée à l'entrepreneuriat social et innovant, management de projets à impact.",
-                        achievements: ["Leadership", "Management", "Entrepreneuriat Social"]
-                    },
-                    {
-                        icon: "fas fa-robot",
-                        title: "Membre Actif - Club Robotique ENIT",
-                        description: "Participation active aux projets techniques et compétitions de robotique avancée.",
-                        achievements: ["Robotique", "Compétitions", "Technique"]
-                    },
-                    {
-                        icon: "fas fa-users",
-                        title: "Responsable RH - Econics",
-                        description: "Gestion des ressources humaines dans une startup innovante de robotique autonome.",
-                        achievements: ["RH", "Startup", "Management"]
-                    },
-                    {
-                        icon: "fas fa-tree",
-                        title: "Responsable Organisation - Journée de l'Arbre",
-                        description: "Coordination d'un événement éco-citoyen majeur rassemblant toute l'école.",
-                        achievements: ["Événementiel", "Écologie", "Logistique"]
-                    }
-                ];
-
-                return (
-                    <section id="associations" className="section alt">
-                        <div className="container">
-                            <div className="section-header">
-                                <h2 className="section-title">
-                                    <span className="section-icon">👥</span>
-                                    Engagements Associatifs
-                                </h2>
-                                <p className="section-subtitle">Leadership et implication dans la communauté étudiante</p>
-                            </div>
-                            <div className="associations-grid">
-                                {associations.map((assoc, index) => (
-                                    <div key={index} className="association-card">
-                                        <div className="association-icon">
-                                            <i className={assoc.icon}></i>
-                                        </div>
-                                        <h3 className="association-title">{assoc.title}</h3>
-                                        <p className="association-description">{assoc.description}</p>
-                                        <div className="association-achievements">
-                                            {assoc.achievements.map((achievement, achIndex) => (
-                                                <span key={achIndex} className="achievement-tag">{achievement}</span>
-                                            ))}
-                                        </div>
-                                    </div>
-                                ))}
-                            </div>
-                        </div>
-                    </section>
-                );
-            };
-
-            // Contact Section
-            const Contact = () => (
-                <section id="contact" className="section">
-                    <div className="container">
-                        <div className="section-header">
-                            <h2 className="section-title">
-                                <span className="section-icon">📞</span>
-                                Contact
-                            </h2>
-                            <p className="section-subtitle">Discutons de vos projets et opportunités</p>
-                        </div>
-                        <div className="contact-content">
-                            <div className="contact-info">
-                                <div className="contact-item">
-                                    <div className="contact-icon">
-                                        <i className="fas fa-envelope"></i>
-                                    </div>
-                                    <div className="contact-details">
-                                        <h4>Email</h4>
-                                        <a href="mailto:yasminebenabdelkrim3@gmail.com">yasminebenabdelkrim3@gmail.com</a>
-                                    </div>
-                                </div>
-                                <div className="contact-item">
-                                    <div className="contact-icon">
-                                        <i className="fab fa-linkedin"></i>
-                                    </div>
-                                    <div className="contact-details">
-                                        <h4>LinkedIn</h4>
-                                        <a href="https://linkedin.com/in/yasmine-ben-abdelkrim">yasmine-ben-abdelkrim</a>
-                                    </div>
-                                </div>
-                                <div className="contact-item">
-                                    <div className="contact-icon">
-                                        <i className="fas fa-phone"></i>
-                                    </div>
-                                    <div className="contact-details">
-                                        <h4>Téléphone</h4>
-                                        <p>+33 7 59 13 09 20</p>
-                                    </div>
-                                </div>
-                                <div className="contact-item">
-                                    <div className="contact-icon">
-                                        <i className="fas fa-map-marker-alt"></i>
-                                    </div>
-                                    <div className="contact-details">
-                                        <h4>Localisation</h4>
-                                        <p>Paris, France</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-            );
-
-            // Footer
-            const Footer = () => (
-                <footer className="footer">
-                    <div className="container">
-                        <div className="footer-content">
-                            <div className="footer-brand">
-                                <h3>Yasmine Ben Abdelkrim</h3>
-                                <p>Ingénieure en Énergies Renouvelables & Innovation</p>
-                            </div>
-                            <div className="footer-links">
-                                <a href="#présentation">Accueil</a>
-                                <a href="#projets">Projets</a>
-                                <a href="#contact">Contact</a>
-                            </div>
-                        </div>
-                        <div className="footer-bottom">
-                            <p>&copy; 2025 Yasmine Ben Abdelkrim. Tous droits réservés.</p>
-                        </div>
-                    </div>
-                </footer>
-            );
-
-            // Render the active section
-            const renderSection = () => {
-                switch (activeSection) {
-                    case 'présentation': return <Presentation />;
-                    case 'formation': return <FormationAcademique />;
-                    case 'projets': return <Projets />;
-                    case 'expériences': return <Experiences />;
-                    case 'associations': return <VieAssociative />;
-                    case 'contact': return <Contact />;
-                    default: return <Presentation />;
-                }
-            };
-
-            return (
-                <div className="app">
-                    <Header />
-                    <main className="main-content">
-                        <Presentation />
-                        <FormationAcademique />
-                        <Projets />
-                        <Experiences />
-                        <VieAssociative />
-                        <Contact />
-                    </main>
-                    <Footer />
-                    <button id="backToTop" onClick={() => window.scrollTo({top: 0, behavior: 'smooth'})}>
-                        <i className="fas fa-chevron-up"></i>
-                    </button>
-                </div>
-            );
-        };
-
-        // Render the App
-        try {
-            const root = ReactDOM.createRoot(document.getElementById('root'));
-            root.render(<App />);
-        } catch (error) {
-            console.error('Failed to render React app:', error);
-            document.getElementById('root').innerHTML = '<p style="color: red; text-align: center;">Error loading portfolio. Check console for details.</p>';
-        }
-
-        // Smooth scrolling for navigation dots
-        document.addEventListener('DOMContentLoaded', function() {
-            const navDots = document.querySelectorAll('.nav-dot');
-            const sections = document.querySelectorAll('section');
-            
-            // Update active dot on scroll
-            window.addEventListener('scroll', function() {
-                let current = '';
-                sections.forEach(section => {
-                    const sectionTop = section.offsetTop;
-                    const sectionHeight = section.clientHeight;
-                    if (scrollY >= (sectionTop - 200)) {
-                        current = section.getAttribute('id');
-                    }
-                });
-
-                navDots.forEach(dot => {
-                    dot.classList.remove('active');
-                    if (dot.getAttribute('data-section') === current) {
-                        dot.classList.add('active');
-                    }
-                });
-            });
-
-            // Click handlers for dots
-            navDots.forEach(dot => {
-                dot.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    const targetId = this.getAttribute('data-section');
-                    const targetSection = document.getElementById(targetId);
-                    if (targetSection) {
-                        targetSection.scrollIntoView({ behavior: 'smooth' });
-                    }
-                });
-            });
-
-            // Back to top button
-            const backToTopButton = document.getElementById('backToTop');
-            window.addEventListener('scroll', () => {
-                if (window.pageYOffset > 300) {
-                    backToTopButton.style.display = 'flex';
-                } else {
-                    backToTopButton.style.display = 'none';
-                }
-            });
-        });
-    </script>
-</body>
-</html>
+<section class="sec contact" id="contact"><div class="wrap"><div class="shead rv"><p class="num">05 · Contact</p><div><h2>Let's talk about your desk.</h2><p>I reply quickly, in English or French.</p></div></div>
+<div class="ct"><a class="rv" href="mailto:yasminebenabdelkrim3@gmail.com"><small>Email</small><span>yasminebenabdelkrim3@gmail.com</span></a><a class="rv d1" href="tel:+33767000943"><small>Phone</small><span>+33 7 67 00 09 43</span></a><a class="rv d2" href="https://linkedin.com/in/yasmine-ben-abdelkrim" target="_blank" rel="noopener"><small>LinkedIn</small><span>yasmine-ben-abdelkrim ↗</span></a><a class="rv d3" href="https://github.com/yasminebenabdelkrim3-source" target="_blank" rel="noopener"><small>GitHub</small><span>yasminebenabdelkrim3-source ↗</span></a></div>
+<div class="cta rv" style="margin-top:28px"><a class="btn" href="assets/Yasmine_BEN_ABDELKRIM_CV.pdf" download>Download my CV ↓</a></div></div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Yasmine Ben Abdelkrim</span><span>Paris · +33 7 67 00 09 43</span></div></footer>
+<script>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* ascii : une courbe de prix vivante */
+const el=document.getElementById('ascii');const CH=' .·:-=+*#%@';let cols,rows,t=0;
+function size(){cols=Math.ceil(el.clientWidth/6.6);rows=Math.ceil(el.clientHeight/12)}
+function frame(){let out='';for(let r=0;r<rows;r++){let line='';for(let c=0;c<cols;c++){const x=c/cols,y=r/rows;
+const cv=.30+.12*Math.sin(x*5.2+t*.6)+.05*Math.sin(x*17-t)+.07*Math.exp(-((x-.72)**2)/.004)*Math.sin(t*2);
+const cv2=.55+.08*Math.sin(x*3.1-t*.4+1);
+let v=Math.max(0,1-Math.abs(y-cv)*7,.55*(1-Math.abs(y-cv2)*12))+.1*Math.sin(x*40+y*30+t*3);if(y>cv)v=Math.max(v,.15*(1-(y-cv)));
+line+=CH[Math.max(0,Math.min(CH.length-1,Math.floor(v*CH.length)))]}out+=line+'\n'}el.textContent=out}
+size();addEventListener('resize',size);frame();
+if(!reduce){let last=0;(function loop(ts){if(ts-last>70){t+=.05;frame();last=ts}requestAnimationFrame(loop)})(0)}
+/* titre qui tape */
+const ty=document.querySelector('.typed');if(ty&&!reduce){const w=ty.dataset.words.split('|');let i=0,j=w[0].length,del=true;
+setTimeout(function step(){const s=w[i];if(del){j--;if(j<=0){del=false;i=(i+1)%w.length}}else{j++;if(j>=w[i].length){del=true;ty.textContent=w[i];return setTimeout(step,2200)}}ty.textContent=w[i].slice(0,Math.max(0,j));setTimeout(step,del?35:65)},2200)}
+/* apparitions + compteurs */
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;x.target.classList.add('in');io.unobserve(x.target)}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(x=>reduce?x.classList.add('in'):io.observe(x));
+const co=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;const b=x.target,n=+b.dataset.n;co.unobserve(b);
+if(reduce){b.textContent=n;return}const t0=performance.now();(function f(now){const k=Math.min(1,(now-t0)/1200);b.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0)}),{threshold:.5});
+document.querySelectorAll('[data-n]').forEach(b=>co.observe(b));
+/* barre de progression, timeline, menu actif */
+const prog=document.getElementById('prog'),tl=document.querySelector('.tl'),fill=document.querySelector('.tl .fill');
+const secs=[...document.querySelectorAll('main section[id]')],links=[...document.querySelectorAll('nav .links a')];
+function onScroll(){const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+if(tl){const r=tl.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.6-r.top)/r.height));fill.style.height=(p*(r.height-12))+'px'}
+let cur='';for(const s of secs)if(s.getBoundingClientRect().top<innerHeight*.35)cur=s.id;links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur))}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* halo qui suit la souris sur les projets */
+document.querySelectorAll('.p').forEach(c=>c.addEventListener('pointermove',ev=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',(ev.clientX-r.left)+'px');c.style.setProperty('--y',(ev.clientY-r.top)+'px')}));
+}</script>
+</body></html>
